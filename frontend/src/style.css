@@ -1,0 +1,55 @@
+body {
+    font-family: sans-serif;
+    background: #d5d5d5;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.box {
+    background: #fff;
+    padding: 16px;
+    border-radius: 8px;
+    width: 420px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input { padding: 8px; flex: 1; }
+button { padding: 8px 12px; cursor: pointer; }
+
+.header, .send {
+    display: flex;
+    gap: 8px;
+    justify-content: space-between;
+}
+
+.messages {
+    height: 400px;
+    overflow-y: auto;
+    border: 1px solid #ababab;
+    border-radius: 10px;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.msg {
+    padding: 6px 10px;
+    background:  #eef;
+    border-radius: 6px;
+    align-self: flex-start;
+    max-width: 80%;
+}
+
+.msg.own { background: #dfd; align-self: flex-end; }
+.msg.system {
+    font-style: italic;
+    color: #888;
+    background: none;
+    align-self: center;
+    font-size: 14px;
+}
